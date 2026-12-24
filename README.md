@@ -1,5 +1,9 @@
 # Telecom Voice and Text Command Classifier
 
+
+#  Experience the live demo version of this project at the following link
+#  https://voice-text-command-classifier.streamlit.app/
+
 Classifies telecom customer commands, typed or spoken, into 16 intents such as balance checks, airtime recharge, SIM blocking and fraud reports.
 
 ## How it works
